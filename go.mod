@@ -256,3 +256,7 @@ require (
 	sigs.k8s.io/randfill v1.0.0 // indirect
 	sigs.k8s.io/structured-merge-diff/v6 v6.4.2 // indirect
 )
+
+replace github.com/fluxcd/pkg/runtime => github.com/Mik4sa/fluxcd-pkg/runtime v0.0.0-20261126222954-a6394af2293e
+
+replace github.com/fluxcd/pkg/apis/event => github.com/Mik4sa/fluxcd-pkg/apis/event v0.0.0-20261126222954-a6394af2293e
