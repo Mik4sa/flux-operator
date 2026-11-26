@@ -9,6 +9,10 @@ WORKDIR /workspace
 COPY go.mod go.mod
 COPY go.sum go.sum
 
+# Copy the vendored fluxcd/pkg modules referenced by replace directives in go.mod
+# (TEST BRANCH ONLY, see hack/fluxcd-pkg/README.md).
+COPY hack/fluxcd-pkg/ hack/fluxcd-pkg/
+
 # Cache the Go Modules
 RUN go mod download
 

@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - main
+      - 'test/**'
     tags:
       - 'v*'
     paths-ignore:
@@ -14,7 +15,8 @@ permissions:
   contents: read
 
 env:
-  IMAGE: ghcr.io/${{ github.repository }}-preview
+  # TEST BRANCH ONLY: lowercase image name for the Mik4sa fork.
+  IMAGE: ghcr.io/mik4sa/flux-operator-preview
 
 jobs:
   branch-build-web:
